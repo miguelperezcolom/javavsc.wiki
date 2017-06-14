@@ -23,6 +23,8 @@ C++ compiled with VS2015 in release mode and O2 optimizations | 70 ns | 666 ms
 
 Results are quite clear: for run tests there is no significant difference.
 
-I will wait for further testing, though I think the real difference 
+I will wait for further testing, though I think the real difference will come because of the way each one implements data structures like hashmaps or strings. 
+
+I discard the results on windows as I would not seriously deploy anything on windows. Not against microsoft, but there are better things out there ;)
 
 

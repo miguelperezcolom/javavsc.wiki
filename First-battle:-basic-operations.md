@@ -19,6 +19,8 @@ Java on Oracle's jdk 1.8 | 40 ns | 75 ms
 C++ compiled with clang compiler | 50 ns | 70 ms
 C++ compiled with VS2015 in release mode and O2 optimizations | 70 ns | 666 ms
 
+Where test1 just adds and substracts integers and test 2 calculates the first 100 digits of number PI.
+
 ## And the winner is
 
 Results are quite clear: for run tests there is **no significant difference**.

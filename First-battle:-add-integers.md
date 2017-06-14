@@ -105,1006 +105,2006 @@ It's nice to see that my expectations are being fulfilled ;)
 ## Full c++ output
 
 ```
-iteration 0 took 182ns
-iteration 1 took 40ns
-iteration 2 took 45ns
-iteration 3 took 48ns
-iteration 4 took 41ns
-iteration 5 took 44ns
-iteration 6 took 50ns
-iteration 7 took 39ns
-iteration 8 took 46ns
-iteration 9 took 49ns
-iteration 10 took 52ns
-iteration 11 took 54ns
-iteration 12 took 53ns
-iteration 13 took 39ns
-iteration 14 took 49ns
-iteration 15 took 44ns
-iteration 16 took 57ns
-iteration 17 took 53ns
-iteration 18 took 40ns
-iteration 19 took 59ns
-iteration 20 took 48ns
-iteration 21 took 50ns
-iteration 22 took 47ns
-iteration 23 took 52ns
-iteration 24 took 39ns
-iteration 25 took 59ns
-iteration 26 took 50ns
-iteration 27 took 51ns
-iteration 28 took 46ns
-iteration 29 took 56ns
-iteration 30 took 48ns
-iteration 31 took 39ns
-iteration 32 took 38ns
-iteration 33 took 53ns
-iteration 34 took 47ns
-iteration 35 took 48ns
-iteration 36 took 51ns
-iteration 37 took 51ns
-iteration 38 took 44ns
-iteration 39 took 39ns
-iteration 40 took 56ns
-iteration 41 took 39ns
-iteration 42 took 39ns
-iteration 43 took 184ns
-iteration 44 took 49ns
-iteration 45 took 39ns
-iteration 46 took 53ns
-iteration 47 took 44ns
-iteration 48 took 53ns
-iteration 49 took 50ns
-iteration 50 took 55ns
-iteration 51 took 59ns
-iteration 52 took 53ns
-iteration 53 took 47ns
-iteration 54 took 49ns
-iteration 55 took 50ns
-iteration 56 took 48ns
-iteration 57 took 54ns
-iteration 58 took 49ns
-iteration 59 took 54ns
-iteration 60 took 51ns
-iteration 61 took 40ns
-iteration 62 took 44ns
-iteration 63 took 39ns
-iteration 64 took 40ns
-iteration 65 took 49ns
-iteration 66 took 54ns
-iteration 67 took 52ns
-iteration 68 took 45ns
-iteration 69 took 44ns
-iteration 70 took 40ns
-iteration 71 took 52ns
-iteration 72 took 54ns
-iteration 73 took 54ns
-iteration 74 took 50ns
-iteration 75 took 42ns
-iteration 76 took 47ns
-iteration 77 took 47ns
-iteration 78 took 50ns
-iteration 79 took 52ns
-iteration 80 took 52ns
-iteration 81 took 47ns
-iteration 82 took 50ns
-iteration 83 took 49ns
-iteration 84 took 53ns
-iteration 85 took 47ns
-iteration 86 took 78ns
-iteration 87 took 50ns
-iteration 88 took 50ns
-iteration 89 took 48ns
-iteration 90 took 44ns
-iteration 91 took 46ns
-iteration 92 took 45ns
-iteration 93 took 42ns
-iteration 94 took 49ns
-iteration 95 took 53ns
+total=49995000
+iteration 0 took 234ns
+total=49995000
+iteration 1 took 67ns
+total=49995000
+iteration 2 took 69ns
+total=49995000
+iteration 3 took 59ns
+total=49995000
+iteration 4 took 71ns
+total=49995000
+iteration 5 took 60ns
+total=49995000
+iteration 6 took 77ns
+total=49995000
+iteration 7 took 73ns
+total=49995000
+iteration 8 took 61ns
+total=49995000
+iteration 9 took 77ns
+total=49995000
+iteration 10 took 62ns
+total=49995000
+iteration 11 took 77ns
+total=49995000
+iteration 12 took 60ns
+total=49995000
+iteration 13 took 63ns
+total=49995000
+iteration 14 took 72ns
+total=49995000
+iteration 15 took 70ns
+total=49995000
+iteration 16 took 75ns
+total=49995000
+iteration 17 took 79ns
+total=49995000
+iteration 18 took 60ns
+total=49995000
+iteration 19 took 75ns
+total=49995000
+iteration 20 took 70ns
+total=49995000
+iteration 21 took 72ns
+total=49995000
+iteration 22 took 63ns
+total=49995000
+iteration 23 took 58ns
+total=49995000
+iteration 24 took 66ns
+total=49995000
+iteration 25 took 70ns
+total=49995000
+iteration 26 took 205ns
+total=49995000
+iteration 27 took 76ns
+total=49995000
+iteration 28 took 76ns
+total=49995000
+iteration 29 took 78ns
+total=49995000
+iteration 30 took 75ns
+total=49995000
+iteration 31 took 78ns
+total=49995000
+iteration 32 took 61ns
+total=49995000
+iteration 33 took 63ns
+total=49995000
+iteration 34 took 72ns
+total=49995000
+iteration 35 took 71ns
+total=49995000
+iteration 36 took 71ns
+total=49995000
+iteration 37 took 61ns
+total=49995000
+iteration 38 took 57ns
+total=49995000
+iteration 39 took 57ns
+total=49995000
+iteration 40 took 66ns
+total=49995000
+iteration 41 took 66ns
+total=49995000
+iteration 42 took 77ns
+total=49995000
+iteration 43 took 69ns
+total=49995000
+iteration 44 took 65ns
+total=49995000
+iteration 45 took 65ns
+total=49995000
+iteration 46 took 65ns
+total=49995000
+iteration 47 took 56ns
+total=49995000
+iteration 48 took 68ns
+total=49995000
+iteration 49 took 70ns
+total=49995000
+iteration 50 took 58ns
+total=49995000
+iteration 51 took 61ns
+total=49995000
+iteration 52 took 148ns
+total=49995000
+iteration 53 took 76ns
+total=49995000
+iteration 54 took 82ns
+total=49995000
+iteration 55 took 77ns
+total=49995000
+iteration 56 took 78ns
+total=49995000
+iteration 57 took 80ns
+total=49995000
+iteration 58 took 77ns
+total=49995000
+iteration 59 took 61ns
+total=49995000
+iteration 60 took 57ns
+total=49995000
+iteration 61 took 62ns
+total=49995000
+iteration 62 took 74ns
+total=49995000
+iteration 63 took 80ns
+total=49995000
+iteration 64 took 79ns
+total=49995000
+iteration 65 took 82ns
+total=49995000
+iteration 66 took 79ns
+total=49995000
+iteration 67 took 77ns
+total=49995000
+iteration 68 took 81ns
+total=49995000
+iteration 69 took 78ns
+total=49995000
+iteration 70 took 79ns
+total=49995000
+iteration 71 took 80ns
+total=49995000
+iteration 72 took 59ns
+total=49995000
+iteration 73 took 69ns
+total=49995000
+iteration 74 took 72ns
+total=49995000
+iteration 75 took 83ns
+total=49995000
+iteration 76 took 77ns
+total=49995000
+iteration 77 took 125ns
+total=49995000
+iteration 78 took 73ns
+total=49995000
+iteration 79 took 70ns
+total=49995000
+iteration 80 took 68ns
+total=49995000
+iteration 81 took 58ns
+total=49995000
+iteration 82 took 58ns
+total=49995000
+iteration 83 took 71ns
+total=49995000
+iteration 84 took 60ns
+total=49995000
+iteration 85 took 67ns
+total=49995000
+iteration 86 took 59ns
+total=49995000
+iteration 87 took 75ns
+total=49995000
+iteration 88 took 62ns
+total=49995000
+iteration 89 took 67ns
+total=49995000
+iteration 90 took 58ns
+total=49995000
+iteration 91 took 62ns
+total=49995000
+iteration 92 took 69ns
+total=49995000
+iteration 93 took 58ns
+total=49995000
+iteration 94 took 72ns
+total=49995000
+iteration 95 took 69ns
+total=49995000
 iteration 96 took 55ns
-iteration 97 took 44ns
-iteration 98 took 48ns
-iteration 99 took 48ns
-iteration 100 took 48ns
-iteration 101 took 56ns
-iteration 102 took 52ns
-iteration 103 took 48ns
-iteration 104 took 53ns
-iteration 105 took 40ns
-iteration 106 took 46ns
-iteration 107 took 47ns
-iteration 108 took 44ns
-iteration 109 took 40ns
-iteration 110 took 41ns
-iteration 111 took 44ns
-iteration 112 took 53ns
-iteration 113 took 47ns
-iteration 114 took 54ns
-iteration 115 took 48ns
-iteration 116 took 55ns
-iteration 117 took 51ns
-iteration 118 took 44ns
-iteration 119 took 48ns
-iteration 120 took 54ns
-iteration 121 took 47ns
-iteration 122 took 53ns
-iteration 123 took 42ns
-iteration 124 took 40ns
-iteration 125 took 41ns
-iteration 126 took 55ns
-iteration 127 took 62ns
-iteration 128 took 55ns
-iteration 129 took 48ns
-iteration 130 took 54ns
-iteration 131 took 45ns
-iteration 132 took 49ns
-iteration 133 took 57ns
-iteration 134 took 50ns
-iteration 135 took 46ns
-iteration 136 took 41ns
-iteration 137 took 51ns
-iteration 138 took 46ns
-iteration 139 took 46ns
-iteration 140 took 56ns
-iteration 141 took 47ns
-iteration 142 took 55ns
-iteration 143 took 54ns
-iteration 144 took 51ns
-iteration 145 took 56ns
-iteration 146 took 56ns
-iteration 147 took 46ns
-iteration 148 took 40ns
-iteration 149 took 56ns
-iteration 150 took 49ns
-iteration 151 took 53ns
-iteration 152 took 49ns
-iteration 153 took 44ns
-iteration 154 took 52ns
-iteration 155 took 49ns
-iteration 156 took 57ns
-iteration 157 took 44ns
-iteration 158 took 54ns
-iteration 159 took 51ns
-iteration 160 took 42ns
-iteration 161 took 47ns
-iteration 162 took 43ns
-iteration 163 took 44ns
-iteration 164 took 40ns
-iteration 165 took 44ns
-iteration 166 took 48ns
-iteration 167 took 49ns
-iteration 168 took 47ns
-iteration 169 took 40ns
-iteration 170 took 39ns
-iteration 171 took 39ns
-iteration 172 took 40ns
-iteration 173 took 39ns
-iteration 174 took 39ns
-iteration 175 took 40ns
-iteration 176 took 36ns
-iteration 177 took 39ns
-iteration 178 took 39ns
-iteration 179 took 39ns
-iteration 180 took 39ns
-iteration 181 took 39ns
-iteration 182 took 39ns
-iteration 183 took 40ns
-iteration 184 took 36ns
-iteration 185 took 40ns
-iteration 186 took 39ns
-iteration 187 took 40ns
-iteration 188 took 39ns
-iteration 189 took 39ns
-iteration 190 took 39ns
-iteration 191 took 39ns
-iteration 192 took 39ns
-iteration 193 took 39ns
-iteration 194 took 40ns
-iteration 195 took 40ns
-iteration 196 took 39ns
-iteration 197 took 39ns
-iteration 198 took 40ns
-iteration 199 took 39ns
-iteration 200 took 40ns
-iteration 201 took 39ns
-iteration 202 took 40ns
-iteration 203 took 40ns
-iteration 204 took 36ns
-iteration 205 took 40ns
-iteration 206 took 39ns
-iteration 207 took 40ns
-iteration 208 took 39ns
-iteration 209 took 110ns
-iteration 210 took 63ns
-iteration 211 took 55ns
-iteration 212 took 42ns
-iteration 213 took 57ns
-iteration 214 took 56ns
-iteration 215 took 48ns
-iteration 216 took 52ns
-iteration 217 took 51ns
-iteration 218 took 48ns
-iteration 219 took 55ns
-iteration 220 took 57ns
-iteration 221 took 53ns
-iteration 222 took 55ns
-iteration 223 took 55ns
-iteration 224 took 47ns
-iteration 225 took 40ns
-iteration 226 took 40ns
-iteration 227 took 41ns
-iteration 228 took 49ns
-iteration 229 took 52ns
-iteration 230 took 51ns
-iteration 231 took 58ns
-iteration 232 took 53ns
-iteration 233 took 42ns
-iteration 234 took 52ns
-iteration 235 took 41ns
-iteration 236 took 39ns
-iteration 237 took 52ns
-iteration 238 took 46ns
-iteration 239 took 49ns
-iteration 240 took 51ns
-iteration 241 took 51ns
-iteration 242 took 47ns
-iteration 243 took 45ns
-iteration 244 took 42ns
-iteration 245 took 52ns
-iteration 246 took 41ns
-iteration 247 took 52ns
-iteration 248 took 54ns
-iteration 249 took 41ns
-iteration 250 took 54ns
-iteration 251 took 40ns
-iteration 252 took 39ns
-iteration 253 took 39ns
-iteration 254 took 40ns
-iteration 255 took 39ns
-iteration 256 took 39ns
-iteration 257 took 40ns
-iteration 258 took 39ns
-iteration 259 took 39ns
-iteration 260 took 39ns
-iteration 261 took 36ns
-iteration 262 took 39ns
-iteration 263 took 39ns
-iteration 264 took 39ns
-iteration 265 took 39ns
-iteration 266 took 39ns
-iteration 267 took 40ns
-iteration 268 took 39ns
-iteration 269 took 40ns
-iteration 270 took 39ns
-iteration 271 took 39ns
-iteration 272 took 40ns
-iteration 273 took 40ns
-iteration 274 took 40ns
-iteration 275 took 36ns
-iteration 276 took 39ns
-iteration 277 took 39ns
-iteration 278 took 40ns
-iteration 279 took 39ns
-iteration 280 took 40ns
-iteration 281 took 40ns
-iteration 282 took 39ns
-iteration 283 took 40ns
-iteration 284 took 40ns
-iteration 285 took 39ns
-iteration 286 took 39ns
-iteration 287 took 40ns
-iteration 288 took 40ns
-iteration 289 took 39ns
-iteration 290 took 39ns
-iteration 291 took 52ns
-iteration 292 took 51ns
-iteration 293 took 48ns
-iteration 294 took 46ns
-iteration 295 took 36ns
-iteration 296 took 45ns
-iteration 297 took 50ns
-iteration 298 took 42ns
-iteration 299 took 43ns
-iteration 300 took 48ns
-iteration 301 took 54ns
-iteration 302 took 41ns
-iteration 303 took 41ns
-iteration 304 took 50ns
-iteration 305 took 58ns
-iteration 306 took 41ns
-iteration 307 took 54ns
-iteration 308 took 40ns
-iteration 309 took 45ns
-iteration 310 took 56ns
-iteration 311 took 41ns
-iteration 312 took 42ns
-iteration 313 took 48ns
-iteration 314 took 51ns
-iteration 315 took 45ns
-iteration 316 took 51ns
-iteration 317 took 51ns
-iteration 318 took 40ns
-iteration 319 took 42ns
-iteration 320 took 44ns
-iteration 321 took 53ns
-iteration 322 took 56ns
-iteration 323 took 48ns
-iteration 324 took 49ns
-iteration 325 took 51ns
-iteration 326 took 44ns
-iteration 327 took 51ns
-iteration 328 took 42ns
-iteration 329 took 43ns
-iteration 330 took 52ns
-iteration 331 took 56ns
+total=49995000
+iteration 97 took 78ns
+total=49995000
+iteration 98 took 72ns
+total=49995000
+iteration 99 took 70ns
+total=49995000
+iteration 100 took 66ns
+total=49995000
+iteration 101 took 68ns
+total=49995000
+iteration 102 took 58ns
+total=49995000
+iteration 103 took 137ns
+total=49995000
+iteration 104 took 68ns
+total=49995000
+iteration 105 took 58ns
+total=49995000
+iteration 106 took 64ns
+total=49995000
+iteration 107 took 60ns
+total=49995000
+iteration 108 took 62ns
+total=49995000
+iteration 109 took 58ns
+total=49995000
+iteration 110 took 55ns
+total=49995000
+iteration 111 took 57ns
+total=49995000
+iteration 112 took 69ns
+total=49995000
+iteration 113 took 80ns
+total=49995000
+iteration 114 took 67ns
+total=49995000
+iteration 115 took 68ns
+total=49995000
+iteration 116 took 58ns
+total=49995000
+iteration 117 took 62ns
+total=49995000
+iteration 118 took 63ns
+total=49995000
+iteration 119 took 63ns
+total=49995000
+iteration 120 took 72ns
+total=49995000
+iteration 121 took 75ns
+total=49995000
+iteration 122 took 68ns
+total=49995000
+iteration 123 took 64ns
+total=49995000
+iteration 124 took 68ns
+total=49995000
+iteration 125 took 70ns
+total=49995000
+iteration 126 took 74ns
+total=49995000
+iteration 127 took 71ns
+total=49995000
+iteration 128 took 330ns
+total=49995000
+iteration 129 took 82ns
+total=49995000
+iteration 130 took 73ns
+total=49995000
+iteration 131 took 71ns
+total=49995000
+iteration 132 took 75ns
+total=49995000
+iteration 133 took 70ns
+total=49995000
+iteration 134 took 56ns
+total=49995000
+iteration 135 took 78ns
+total=49995000
+iteration 136 took 59ns
+total=49995000
+iteration 137 took 57ns
+total=49995000
+iteration 138 took 57ns
+total=49995000
+iteration 139 took 58ns
+total=49995000
+iteration 140 took 68ns
+total=49995000
+iteration 141 took 57ns
+total=49995000
+iteration 142 took 57ns
+total=49995000
+iteration 143 took 56ns
+total=49995000
+iteration 144 took 60ns
+total=49995000
+iteration 145 took 63ns
+total=49995000
+iteration 146 took 77ns
+total=49995000
+iteration 147 took 65ns
+total=49995000
+iteration 148 took 57ns
+total=49995000
+iteration 149 took 55ns
+total=49995000
+iteration 150 took 55ns
+total=49995000
+iteration 151 took 55ns
+total=49995000
+iteration 152 took 63ns
+total=49995000
+iteration 153 took 255ns
+total=49995000
+iteration 154 took 56ns
+total=49995000
+iteration 155 took 76ns
+total=49995000
+iteration 156 took 65ns
+total=49995000
+iteration 157 took 55ns
+total=49995000
+iteration 158 took 56ns
+total=49995000
+iteration 159 took 65ns
+total=49995000
+iteration 160 took 73ns
+total=49995000
+iteration 161 took 58ns
+total=49995000
+iteration 162 took 56ns
+total=49995000
+iteration 163 took 62ns
+total=49995000
+iteration 164 took 57ns
+total=49995000
+iteration 165 took 60ns
+total=49995000
+iteration 166 took 74ns
+total=49995000
+iteration 167 took 60ns
+total=49995000
+iteration 168 took 57ns
+total=49995000
+iteration 169 took 58ns
+total=49995000
+iteration 170 took 57ns
+total=49995000
+iteration 171 took 69ns
+total=49995000
+iteration 172 took 77ns
+total=49995000
+iteration 173 took 56ns
+total=49995000
+iteration 174 took 69ns
+total=49995000
+iteration 175 took 63ns
+total=49995000
+iteration 176 took 59ns
+total=49995000
+iteration 177 took 175ns
+total=49995000
+iteration 178 took 107ns
+total=49995000
+iteration 179 took 56ns
+total=49995000
+iteration 180 took 82ns
+total=49995000
+iteration 181 took 85ns
+total=49995000
+iteration 182 took 82ns
+total=49995000
+iteration 183 took 72ns
+total=49995000
+iteration 184 took 83ns
+total=49995000
+iteration 185 took 68ns
+total=49995000
+iteration 186 took 73ns
+total=49995000
+iteration 187 took 68ns
+total=49995000
+iteration 188 took 80ns
+total=49995000
+iteration 189 took 65ns
+total=49995000
+iteration 190 took 75ns
+total=49995000
+iteration 191 took 75ns
+total=49995000
+iteration 192 took 70ns
+total=49995000
+iteration 193 took 70ns
+total=49995000
+iteration 194 took 66ns
+total=49995000
+iteration 195 took 72ns
+total=49995000
+iteration 196 took 74ns
+total=49995000
+iteration 197 took 73ns
+total=49995000
+iteration 198 took 75ns
+total=49995000
+iteration 199 took 73ns
+total=49995000
+iteration 200 took 68ns
+total=49995000
+iteration 201 took 74ns
+total=49995000
+iteration 202 took 140ns
+total=49995000
+iteration 203 took 86ns
+total=49995000
+iteration 204 took 71ns
+total=49995000
+iteration 205 took 57ns
+total=49995000
+iteration 206 took 67ns
+total=49995000
+iteration 207 took 78ns
+total=49995000
+iteration 208 took 62ns
+total=49995000
+iteration 209 took 64ns
+total=49995000
+iteration 210 took 65ns
+total=49995000
+iteration 211 took 58ns
+total=49995000
+iteration 212 took 58ns
+total=49995000
+iteration 213 took 64ns
+total=49995000
+iteration 214 took 59ns
+total=49995000
+iteration 215 took 57ns
+total=49995000
+iteration 216 took 57ns
+total=49995000
+iteration 217 took 63ns
+total=49995000
+iteration 218 took 70ns
+total=49995000
+iteration 219 took 70ns
+total=49995000
+iteration 220 took 67ns
+total=49995000
+iteration 221 took 59ns
+total=49995000
+iteration 222 took 76ns
+total=49995000
+iteration 223 took 73ns
+total=49995000
+iteration 224 took 64ns
+total=49995000
+iteration 225 took 60ns
+total=49995000
+iteration 226 took 67ns
+total=49995000
+iteration 227 took 151ns
+total=49995000
+iteration 228 took 76ns
+total=49995000
+iteration 229 took 83ns
+total=49995000
+iteration 230 took 82ns
+total=49995000
+iteration 231 took 81ns
+total=49995000
+iteration 232 took 70ns
+total=49995000
+iteration 233 took 70ns
+total=49995000
+iteration 234 took 67ns
+total=49995000
+iteration 235 took 67ns
+total=49995000
+iteration 236 took 77ns
+total=49995000
+iteration 237 took 70ns
+total=49995000
+iteration 238 took 75ns
+total=49995000
+iteration 239 took 72ns
+total=49995000
+iteration 240 took 66ns
+total=49995000
+iteration 241 took 82ns
+total=49995000
+iteration 242 took 60ns
+total=49995000
+iteration 243 took 68ns
+total=49995000
+iteration 244 took 76ns
+total=49995000
+iteration 245 took 75ns
+total=49995000
+iteration 246 took 70ns
+total=49995000
+iteration 247 took 65ns
+total=49995000
+iteration 248 took 75ns
+total=49995000
+iteration 249 took 72ns
+total=49995000
+iteration 250 took 56ns
+total=49995000
+iteration 251 took 77ns
+total=49995000
+iteration 252 took 172ns
+total=49995000
+iteration 253 took 68ns
+total=49995000
+iteration 254 took 72ns
+total=49995000
+iteration 255 took 64ns
+total=49995000
+iteration 256 took 64ns
+total=49995000
+iteration 257 took 75ns
+total=49995000
+iteration 258 took 60ns
+total=49995000
+iteration 259 took 73ns
+total=49995000
+iteration 260 took 76ns
+total=49995000
+iteration 261 took 61ns
+total=49995000
+iteration 262 took 75ns
+total=49995000
+iteration 263 took 65ns
+total=49995000
+iteration 264 took 60ns
+total=49995000
+iteration 265 took 63ns
+total=49995000
+iteration 266 took 73ns
+total=49995000
+iteration 267 took 76ns
+total=49995000
+iteration 268 took 63ns
+total=49995000
+iteration 269 took 74ns
+total=49995000
+iteration 270 took 69ns
+total=49995000
+iteration 271 took 66ns
+total=49995000
+iteration 272 took 66ns
+total=49995000
+iteration 273 took 70ns
+total=49995000
+iteration 274 took 75ns
+total=49995000
+iteration 275 took 59ns
+total=49995000
+iteration 276 took 70ns
+total=49995000
+iteration 277 took 150ns
+total=49995000
+iteration 278 took 70ns
+total=49995000
+iteration 279 took 60ns
+total=49995000
+iteration 280 took 60ns
+total=49995000
+iteration 281 took 59ns
+total=49995000
+iteration 282 took 71ns
+total=49995000
+iteration 283 took 65ns
+total=49995000
+iteration 284 took 67ns
+total=49995000
+iteration 285 took 64ns
+total=49995000
+iteration 286 took 65ns
+total=49995000
+iteration 287 took 66ns
+total=49995000
+iteration 288 took 65ns
+total=49995000
+iteration 289 took 77ns
+total=49995000
+iteration 290 took 98ns
+total=49995000
+iteration 291 took 73ns
+total=49995000
+iteration 292 took 65ns
+total=49995000
+iteration 293 took 72ns
+total=49995000
+iteration 294 took 64ns
+total=49995000
+iteration 295 took 60ns
+total=49995000
+iteration 296 took 65ns
+total=49995000
+iteration 297 took 69ns
+total=49995000
+iteration 298 took 67ns
+total=49995000
+iteration 299 took 70ns
+total=49995000
+iteration 300 took 72ns
+total=49995000
+iteration 301 took 57ns
+total=49995000
+iteration 302 took 139ns
+total=49995000
+iteration 303 took 85ns
+total=49995000
+iteration 304 took 63ns
+total=49995000
+iteration 305 took 61ns
+total=49995000
+iteration 306 took 56ns
+total=49995000
+iteration 307 took 57ns
+total=49995000
+iteration 308 took 56ns
+total=49995000
+iteration 309 took 58ns
+total=49995000
+iteration 310 took 57ns
+total=49995000
+iteration 311 took 57ns
+total=49995000
+iteration 312 took 58ns
+total=49995000
+iteration 313 took 55ns
+total=49995000
+iteration 314 took 60ns
+total=49995000
+iteration 315 took 67ns
+total=49995000
+iteration 316 took 57ns
+total=49995000
+iteration 317 took 55ns
+total=49995000
+iteration 318 took 70ns
+total=49995000
+iteration 319 took 70ns
+total=49995000
+iteration 320 took 57ns
+total=49995000
+iteration 321 took 56ns
+total=49995000
+iteration 322 took 60ns
+total=49995000
+iteration 323 took 60ns
+total=49995000
+iteration 324 took 62ns
+total=49995000
+iteration 325 took 57ns
+total=49995000
+iteration 326 took 81ns
+total=49995000
+iteration 327 took 152ns
+total=49995000
+iteration 328 took 66ns
+total=49995000
+iteration 329 took 57ns
+total=49995000
+iteration 330 took 68ns
+total=49995000
+iteration 331 took 57ns
+total=49995000
 iteration 332 took 62ns
-iteration 333 took 46ns
-iteration 334 took 44ns
-iteration 335 took 47ns
-iteration 336 took 41ns
-iteration 337 took 44ns
-iteration 338 took 45ns
-iteration 339 took 40ns
-iteration 340 took 44ns
-iteration 341 took 40ns
+total=49995000
+iteration 333 took 57ns
+total=49995000
+iteration 334 took 57ns
+total=49995000
+iteration 335 took 60ns
+total=49995000
+iteration 336 took 57ns
+total=49995000
+iteration 337 took 57ns
+total=49995000
+iteration 338 took 62ns
+total=49995000
+iteration 339 took 60ns
+total=49995000
+iteration 340 took 57ns
+total=49995000
+iteration 341 took 60ns
+total=49995000
 iteration 342 took 55ns
-iteration 343 took 46ns
-iteration 344 took 40ns
-iteration 345 took 54ns
-iteration 346 took 49ns
-iteration 347 took 41ns
-iteration 348 took 53ns
-iteration 349 took 44ns
-iteration 350 took 51ns
-iteration 351 took 51ns
-iteration 352 took 45ns
-iteration 353 took 52ns
-iteration 354 took 50ns
-iteration 355 took 50ns
-iteration 356 took 49ns
-iteration 357 took 50ns
-iteration 358 took 45ns
-iteration 359 took 51ns
-iteration 360 took 42ns
+total=49995000
+iteration 343 took 57ns
+total=49995000
+iteration 344 took 60ns
+total=49995000
+iteration 345 took 55ns
+total=49995000
+iteration 346 took 57ns
+total=49995000
+iteration 347 took 65ns
+total=49995000
+iteration 348 took 57ns
+total=49995000
+iteration 349 took 69ns
+total=49995000
+iteration 350 took 58ns
+total=49995000
+iteration 351 took 68ns
+total=49995000
+iteration 352 took 255ns
+total=49995000
+iteration 353 took 82ns
+total=49995000
+iteration 354 took 77ns
+total=49995000
+iteration 355 took 71ns
+total=49995000
+iteration 356 took 55ns
+total=49995000
+iteration 357 took 61ns
+total=49995000
+iteration 358 took 58ns
+total=49995000
+iteration 359 took 55ns
+total=49995000
+iteration 360 took 71ns
+total=49995000
 iteration 361 took 55ns
-iteration 362 took 48ns
-iteration 363 took 47ns
-iteration 364 took 59ns
-iteration 365 took 44ns
-iteration 366 took 50ns
-iteration 367 took 44ns
-iteration 368 took 48ns
-iteration 369 took 56ns
-iteration 370 took 53ns
-iteration 371 took 53ns
+total=49995000
+iteration 362 took 60ns
+total=49995000
+iteration 363 took 63ns
+total=49995000
+iteration 364 took 56ns
+total=49995000
+iteration 365 took 55ns
+total=49995000
+iteration 366 took 63ns
+total=49995000
+iteration 367 took 58ns
+total=49995000
+iteration 368 took 57ns
+total=49995000
+iteration 369 took 74ns
+total=49995000
+iteration 370 took 61ns
+total=49995000
+iteration 371 took 68ns
+total=49995000
 iteration 372 took 56ns
-iteration 373 took 68ns
+total=49995000
+iteration 373 took 57ns
+total=49995000
 iteration 374 took 63ns
-iteration 375 took 49ns
-iteration 376 took 44ns
-iteration 377 took 56ns
-iteration 378 took 55ns
-iteration 379 took 46ns
-iteration 380 took 44ns
-iteration 381 took 48ns
-iteration 382 took 43ns
-iteration 383 took 45ns
-iteration 384 took 46ns
-iteration 385 took 44ns
-iteration 386 took 44ns
-iteration 387 took 56ns
-iteration 388 took 42ns
-iteration 389 took 48ns
-iteration 390 took 51ns
-iteration 391 took 46ns
-iteration 392 took 47ns
-iteration 393 took 49ns
-iteration 394 took 49ns
-iteration 395 took 44ns
-iteration 396 took 53ns
-iteration 397 took 49ns
-iteration 398 took 50ns
-iteration 399 took 48ns
-iteration 400 took 39ns
-iteration 401 took 56ns
-iteration 402 took 55ns
-iteration 403 took 51ns
-iteration 404 took 50ns
-iteration 405 took 53ns
-iteration 406 took 50ns
-iteration 407 took 44ns
-iteration 408 took 45ns
-iteration 409 took 41ns
-iteration 410 took 54ns
-iteration 411 took 49ns
-iteration 412 took 48ns
-iteration 413 took 40ns
-iteration 414 took 52ns
-iteration 415 took 53ns
-iteration 416 took 47ns
-iteration 417 took 40ns
-iteration 418 took 53ns
-iteration 419 took 55ns
-iteration 420 took 57ns
-iteration 421 took 46ns
-iteration 422 took 41ns
-iteration 423 took 46ns
-iteration 424 took 59ns
-iteration 425 took 48ns
-iteration 426 took 57ns
-iteration 427 took 46ns
-iteration 428 took 42ns
-iteration 429 took 51ns
-iteration 430 took 52ns
-iteration 431 took 55ns
-iteration 432 took 48ns
-iteration 433 took 39ns
-iteration 434 took 53ns
-iteration 435 took 52ns
-iteration 436 took 51ns
-iteration 437 took 52ns
-iteration 438 took 49ns
-iteration 439 took 50ns
-iteration 440 took 53ns
-iteration 441 took 53ns
-iteration 442 took 46ns
-iteration 443 took 49ns
-iteration 444 took 49ns
-iteration 445 took 54ns
-iteration 446 took 48ns
-iteration 447 took 52ns
-iteration 448 took 48ns
-iteration 449 took 41ns
-iteration 450 took 39ns
-iteration 451 took 55ns
-iteration 452 took 45ns
-iteration 453 took 41ns
-iteration 454 took 48ns
-iteration 455 took 61ns
-iteration 456 took 67ns
-iteration 457 took 52ns
-iteration 458 took 47ns
-iteration 459 took 52ns
-iteration 460 took 51ns
-iteration 461 took 45ns
-iteration 462 took 48ns
-iteration 463 took 51ns
-iteration 464 took 48ns
-iteration 465 took 49ns
-iteration 466 took 49ns
-iteration 467 took 47ns
-iteration 468 took 48ns
-iteration 469 took 43ns
-iteration 470 took 51ns
-iteration 471 took 50ns
-iteration 472 took 58ns
-iteration 473 took 42ns
-iteration 474 took 51ns
-iteration 475 took 49ns
-iteration 476 took 53ns
-iteration 477 took 57ns
-iteration 478 took 50ns
-iteration 479 took 56ns
-iteration 480 took 54ns
-iteration 481 took 42ns
-iteration 482 took 47ns
-iteration 483 took 49ns
-iteration 484 took 54ns
-iteration 485 took 54ns
-iteration 486 took 48ns
-iteration 487 took 51ns
-iteration 488 took 44ns
-iteration 489 took 53ns
-iteration 490 took 47ns
-iteration 491 took 56ns
-iteration 492 took 46ns
-iteration 493 took 48ns
-iteration 494 took 53ns
-iteration 495 took 52ns
-iteration 496 took 60ns
-iteration 497 took 45ns
-iteration 498 took 47ns
-iteration 499 took 48ns
-iteration 500 took 59ns
-iteration 501 took 46ns
-iteration 502 took 49ns
-iteration 503 took 46ns
-iteration 504 took 44ns
-iteration 505 took 48ns
-iteration 506 took 52ns
-iteration 507 took 46ns
-iteration 508 took 50ns
-iteration 509 took 48ns
-iteration 510 took 53ns
-iteration 511 took 52ns
-iteration 512 took 50ns
-iteration 513 took 47ns
-iteration 514 took 49ns
-iteration 515 took 45ns
-iteration 516 took 55ns
-iteration 517 took 49ns
-iteration 518 took 49ns
-iteration 519 took 50ns
-iteration 520 took 45ns
-iteration 521 took 46ns
-iteration 522 took 52ns
-iteration 523 took 56ns
-iteration 524 took 51ns
-iteration 525 took 57ns
-iteration 526 took 55ns
-iteration 527 took 46ns
-iteration 528 took 44ns
-iteration 529 took 55ns
-iteration 530 took 59ns
-iteration 531 took 60ns
-iteration 532 took 49ns
-iteration 533 took 48ns
-iteration 534 took 51ns
-iteration 535 took 53ns
-iteration 536 took 54ns
-iteration 537 took 61ns
-iteration 538 took 59ns
-iteration 539 took 59ns
-iteration 540 took 52ns
-iteration 541 took 42ns
-iteration 542 took 58ns
-iteration 543 took 42ns
-iteration 544 took 53ns
-iteration 545 took 57ns
-iteration 546 took 43ns
-iteration 547 took 57ns
-iteration 548 took 43ns
-iteration 549 took 51ns
-iteration 550 took 46ns
-iteration 551 took 46ns
-iteration 552 took 42ns
-iteration 553 took 44ns
-iteration 554 took 46ns
-iteration 555 took 47ns
-iteration 556 took 49ns
-iteration 557 took 44ns
-iteration 558 took 48ns
-iteration 559 took 45ns
-iteration 560 took 42ns
-iteration 561 took 44ns
-iteration 562 took 57ns
-iteration 563 took 51ns
-iteration 564 took 59ns
-iteration 565 took 55ns
-iteration 566 took 56ns
-iteration 567 took 47ns
-iteration 568 took 59ns
-iteration 569 took 56ns
-iteration 570 took 47ns
-iteration 571 took 45ns
-iteration 572 took 42ns
-iteration 573 took 56ns
-iteration 574 took 42ns
-iteration 575 took 57ns
-iteration 576 took 50ns
-iteration 577 took 55ns
-iteration 578 took 228ns
-iteration 579 took 84ns
-iteration 580 took 53ns
-iteration 581 took 63ns
-iteration 582 took 41ns
-iteration 583 took 47ns
-iteration 584 took 44ns
-iteration 585 took 63ns
-iteration 586 took 40ns
-iteration 587 took 41ns
-iteration 588 took 47ns
-iteration 589 took 51ns
-iteration 590 took 40ns
-iteration 591 took 40ns
-iteration 592 took 41ns
-iteration 593 took 50ns
-iteration 594 took 40ns
-iteration 595 took 47ns
-iteration 596 took 46ns
-iteration 597 took 54ns
-iteration 598 took 41ns
-iteration 599 took 41ns
-iteration 600 took 53ns
-iteration 601 took 56ns
-iteration 602 took 41ns
-iteration 603 took 44ns
-iteration 604 took 47ns
-iteration 605 took 41ns
-iteration 606 took 43ns
-iteration 607 took 43ns
-iteration 608 took 49ns
-iteration 609 took 41ns
-iteration 610 took 41ns
-iteration 611 took 41ns
-iteration 612 took 40ns
-iteration 613 took 42ns
-iteration 614 took 46ns
-iteration 615 took 42ns
-iteration 616 took 47ns
-iteration 617 took 55ns
-iteration 618 took 44ns
-iteration 619 took 153ns
-iteration 620 took 48ns
-iteration 621 took 47ns
-iteration 622 took 50ns
-iteration 623 took 41ns
-iteration 624 took 41ns
-iteration 625 took 41ns
-iteration 626 took 45ns
-iteration 627 took 41ns
-iteration 628 took 61ns
-iteration 629 took 44ns
-iteration 630 took 59ns
-iteration 631 took 52ns
-iteration 632 took 59ns
-iteration 633 took 51ns
-iteration 634 took 52ns
-iteration 635 took 50ns
-iteration 636 took 59ns
-iteration 637 took 58ns
-iteration 638 took 58ns
-iteration 639 took 50ns
-iteration 640 took 44ns
-iteration 641 took 43ns
-iteration 642 took 42ns
-iteration 643 took 49ns
-iteration 644 took 59ns
-iteration 645 took 42ns
-iteration 646 took 53ns
-iteration 647 took 54ns
-iteration 648 took 57ns
-iteration 649 took 49ns
-iteration 650 took 61ns
-iteration 651 took 41ns
-iteration 652 took 40ns
-iteration 653 took 50ns
-iteration 654 took 41ns
-iteration 655 took 53ns
-iteration 656 took 51ns
-iteration 657 took 52ns
-iteration 658 took 50ns
-iteration 659 took 69ns
-iteration 660 took 43ns
-iteration 661 took 52ns
-iteration 662 took 43ns
-iteration 663 took 42ns
-iteration 664 took 51ns
-iteration 665 took 51ns
-iteration 666 took 57ns
-iteration 667 took 47ns
-iteration 668 took 60ns
-iteration 669 took 51ns
-iteration 670 took 61ns
-iteration 671 took 50ns
-iteration 672 took 47ns
-iteration 673 took 54ns
-iteration 674 took 43ns
-iteration 675 took 40ns
-iteration 676 took 55ns
-iteration 677 took 51ns
-iteration 678 took 52ns
-iteration 679 took 50ns
-iteration 680 took 51ns
-iteration 681 took 78ns
-iteration 682 took 55ns
-iteration 683 took 58ns
-iteration 684 took 42ns
-iteration 685 took 51ns
-iteration 686 took 53ns
-iteration 687 took 60ns
-iteration 688 took 42ns
-iteration 689 took 54ns
-iteration 690 took 51ns
-iteration 691 took 54ns
-iteration 692 took 57ns
-iteration 693 took 56ns
-iteration 694 took 58ns
-iteration 695 took 45ns
-iteration 696 took 58ns
-iteration 697 took 50ns
-iteration 698 took 44ns
-iteration 699 took 44ns
-iteration 700 took 134ns
-iteration 701 took 68ns
-iteration 702 took 54ns
-iteration 703 took 42ns
-iteration 704 took 51ns
-iteration 705 took 52ns
-iteration 706 took 46ns
-iteration 707 took 44ns
-iteration 708 took 45ns
-iteration 709 took 43ns
-iteration 710 took 56ns
+total=49995000
+iteration 375 took 71ns
+total=49995000
+iteration 376 took 58ns
+total=49995000
+iteration 377 took 145ns
+total=49995000
+iteration 378 took 80ns
+total=49995000
+iteration 379 took 87ns
+total=49995000
+iteration 380 took 74ns
+total=49995000
+iteration 381 took 57ns
+total=49995000
+iteration 382 took 61ns
+total=49995000
+iteration 383 took 66ns
+total=49995000
+iteration 384 took 82ns
+total=49995000
+iteration 385 took 78ns
+total=49995000
+iteration 386 took 85ns
+total=49995000
+iteration 387 took 80ns
+total=49995000
+iteration 388 took 61ns
+total=49995000
+iteration 389 took 74ns
+total=49995000
+iteration 390 took 67ns
+total=49995000
+iteration 391 took 60ns
+total=49995000
+iteration 392 took 75ns
+total=49995000
+iteration 393 took 87ns
+total=49995000
+iteration 394 took 73ns
+total=49995000
+iteration 395 took 75ns
+total=49995000
+iteration 396 took 78ns
+total=49995000
+iteration 397 took 68ns
+total=49995000
+iteration 398 took 83ns
+total=49995000
+iteration 399 took 82ns
+total=49995000
+iteration 400 took 85ns
+total=49995000
+iteration 401 took 77ns
+total=49995000
+iteration 402 took 165ns
+total=49995000
+iteration 403 took 123ns
+total=49995000
+iteration 404 took 83ns
+total=49995000
+iteration 405 took 68ns
+total=49995000
+iteration 406 took 72ns
+total=49995000
+iteration 407 took 67ns
+total=49995000
+iteration 408 took 77ns
+total=49995000
+iteration 409 took 72ns
+total=49995000
+iteration 410 took 72ns
+total=49995000
+iteration 411 took 72ns
+total=49995000
+iteration 412 took 63ns
+total=49995000
+iteration 413 took 70ns
+total=49995000
+iteration 414 took 65ns
+total=49995000
+iteration 415 took 66ns
+total=49995000
+iteration 416 took 79ns
+total=49995000
+iteration 417 took 74ns
+total=49995000
+iteration 418 took 72ns
+total=49995000
+iteration 419 took 66ns
+total=49995000
+iteration 420 took 68ns
+total=49995000
+iteration 421 took 74ns
+total=49995000
+iteration 422 took 73ns
+total=49995000
+iteration 423 took 74ns
+total=49995000
+iteration 424 took 74ns
+total=49995000
+iteration 425 took 71ns
+total=49995000
+iteration 426 took 72ns
+total=49995000
+iteration 427 took 146ns
+total=49995000
+iteration 428 took 87ns
+total=49995000
+iteration 429 took 72ns
+total=49995000
+iteration 430 took 71ns
+total=49995000
+iteration 431 took 74ns
+total=49995000
+iteration 432 took 70ns
+total=49995000
+iteration 433 took 74ns
+total=49995000
+iteration 434 took 65ns
+total=49995000
+iteration 435 took 72ns
+total=49995000
+iteration 436 took 75ns
+total=49995000
+iteration 437 took 70ns
+total=49995000
+iteration 438 took 68ns
+total=49995000
+iteration 439 took 66ns
+total=49995000
+iteration 440 took 73ns
+total=49995000
+iteration 441 took 75ns
+total=49995000
+iteration 442 took 73ns
+total=49995000
+iteration 443 took 75ns
+total=49995000
+iteration 444 took 75ns
+total=49995000
+iteration 445 took 65ns
+total=49995000
+iteration 446 took 77ns
+total=49995000
+iteration 447 took 73ns
+total=49995000
+iteration 448 took 64ns
+total=49995000
+iteration 449 took 70ns
+total=49995000
+iteration 450 took 72ns
+total=49995000
+iteration 451 took 75ns
+total=49995000
+iteration 452 took 133ns
+total=49995000
+iteration 453 took 79ns
+total=49995000
+iteration 454 took 68ns
+total=49995000
+iteration 455 took 66ns
+total=49995000
+iteration 456 took 57ns
+total=49995000
+iteration 457 took 70ns
+total=49995000
+iteration 458 took 73ns
+total=49995000
+iteration 459 took 70ns
+total=49995000
+iteration 460 took 75ns
+total=49995000
+iteration 461 took 71ns
+total=49995000
+iteration 462 took 70ns
+total=49995000
+iteration 463 took 71ns
+total=49995000
+iteration 464 took 66ns
+total=49995000
+iteration 465 took 70ns
+total=49995000
+iteration 466 took 66ns
+total=49995000
+iteration 467 took 77ns
+total=49995000
+iteration 468 took 75ns
+total=49995000
+iteration 469 took 78ns
+total=49995000
+iteration 470 took 70ns
+total=49995000
+iteration 471 took 67ns
+total=49995000
+iteration 472 took 78ns
+total=49995000
+iteration 473 took 68ns
+total=49995000
+iteration 474 took 69ns
+total=49995000
+iteration 475 took 69ns
+total=49995000
+iteration 476 took 70ns
+total=49995000
+iteration 477 took 165ns
+total=49995000
+iteration 478 took 67ns
+total=49995000
+iteration 479 took 61ns
+total=49995000
+iteration 480 took 56ns
+total=49995000
+iteration 481 took 73ns
+total=49995000
+iteration 482 took 67ns
+total=49995000
+iteration 483 took 70ns
+total=49995000
+iteration 484 took 60ns
+total=49995000
+iteration 485 took 83ns
+total=49995000
+iteration 486 took 82ns
+total=49995000
+iteration 487 took 70ns
+total=49995000
+iteration 488 took 72ns
+total=49995000
+iteration 489 took 75ns
+total=49995000
+iteration 490 took 70ns
+total=49995000
+iteration 491 took 65ns
+total=49995000
+iteration 492 took 63ns
+total=49995000
+iteration 493 took 68ns
+total=49995000
+iteration 494 took 61ns
+total=49995000
+iteration 495 took 63ns
+total=49995000
+iteration 496 took 67ns
+total=49995000
+iteration 497 took 57ns
+total=49995000
+iteration 498 took 63ns
+total=49995000
+iteration 499 took 75ns
+total=49995000
+iteration 500 took 65ns
+total=49995000
+iteration 501 took 70ns
+total=49995000
+iteration 502 took 170ns
+total=49995000
+iteration 503 took 82ns
+total=49995000
+iteration 504 took 61ns
+total=49995000
+iteration 505 took 75ns
+total=49995000
+iteration 506 took 76ns
+total=49995000
+iteration 507 took 85ns
+total=49995000
+iteration 508 took 80ns
+total=49995000
+iteration 509 took 70ns
+total=49995000
+iteration 510 took 69ns
+total=49995000
+iteration 511 took 65ns
+total=49995000
+iteration 512 took 74ns
+total=49995000
+iteration 513 took 67ns
+total=49995000
+iteration 514 took 68ns
+total=49995000
+iteration 515 took 73ns
+total=49995000
+iteration 516 took 72ns
+total=49995000
+iteration 517 took 72ns
+total=49995000
+iteration 518 took 71ns
+total=49995000
+iteration 519 took 72ns
+total=49995000
+iteration 520 took 75ns
+total=49995000
+iteration 521 took 70ns
+total=49995000
+iteration 522 took 72ns
+total=49995000
+iteration 523 took 75ns
+total=49995000
+iteration 524 took 73ns
+total=49995000
+iteration 525 took 67ns
+total=49995000
+iteration 526 took 72ns
+total=49995000
+iteration 527 took 153ns
+total=49995000
+iteration 528 took 100ns
+total=49995000
+iteration 529 took 77ns
+total=49995000
+iteration 530 took 72ns
+total=49995000
+iteration 531 took 65ns
+total=49995000
+iteration 532 took 65ns
+total=49995000
+iteration 533 took 73ns
+total=49995000
+iteration 534 took 80ns
+total=49995000
+iteration 535 took 73ns
+total=49995000
+iteration 536 took 72ns
+total=49995000
+iteration 537 took 73ns
+total=49995000
+iteration 538 took 70ns
+total=49995000
+iteration 539 took 75ns
+total=49995000
+iteration 540 took 75ns
+total=49995000
+iteration 541 took 73ns
+total=49995000
+iteration 542 took 75ns
+total=49995000
+iteration 543 took 70ns
+total=49995000
+iteration 544 took 75ns
+total=49995000
+iteration 545 took 62ns
+total=49995000
+iteration 546 took 58ns
+total=49995000
+iteration 547 took 63ns
+total=49995000
+iteration 548 took 71ns
+total=49995000
+iteration 549 took 73ns
+total=49995000
+iteration 550 took 73ns
+total=49995000
+iteration 551 took 78ns
+total=49995000
+iteration 552 took 160ns
+total=49995000
+iteration 553 took 70ns
+total=49995000
+iteration 554 took 71ns
+total=49995000
+iteration 555 took 62ns
+total=49995000
+iteration 556 took 80ns
+total=49995000
+iteration 557 took 82ns
+total=49995000
+iteration 558 took 63ns
+total=49995000
+iteration 559 took 75ns
+total=49995000
+iteration 560 took 70ns
+total=49995000
+iteration 561 took 80ns
+total=49995000
+iteration 562 took 84ns
+total=49995000
+iteration 563 took 75ns
+total=49995000
+iteration 564 took 56ns
+total=49995000
+iteration 565 took 69ns
+total=49995000
+iteration 566 took 68ns
+total=49995000
+iteration 567 took 72ns
+total=49995000
+iteration 568 took 65ns
+total=49995000
+iteration 569 took 68ns
+total=49995000
+iteration 570 took 65ns
+total=49995000
+iteration 571 took 66ns
+total=49995000
+iteration 572 took 69ns
+total=49995000
+iteration 573 took 65ns
+total=49995000
+iteration 574 took 67ns
+total=49995000
+iteration 575 took 73ns
+total=49995000
+iteration 576 took 70ns
+total=49995000
+iteration 577 took 142ns
+total=49995000
+iteration 578 took 78ns
+total=49995000
+iteration 579 took 70ns
+total=49995000
+iteration 580 took 74ns
+total=49995000
+iteration 581 took 57ns
+total=49995000
+iteration 582 took 69ns
+total=49995000
+iteration 583 took 65ns
+total=49995000
+iteration 584 took 77ns
+total=49995000
+iteration 585 took 78ns
+total=49995000
+iteration 586 took 75ns
+total=49995000
+iteration 587 took 79ns
+total=49995000
+iteration 588 took 56ns
+total=49995000
+iteration 589 took 73ns
+total=49995000
+iteration 590 took 60ns
+total=49995000
+iteration 591 took 79ns
+total=49995000
+iteration 592 took 73ns
+total=49995000
+iteration 593 took 77ns
+total=49995000
+iteration 594 took 75ns
+total=49995000
+iteration 595 took 80ns
+total=49995000
+iteration 596 took 70ns
+total=49995000
+iteration 597 took 74ns
+total=49995000
+iteration 598 took 75ns
+total=49995000
+iteration 599 took 67ns
+total=49995000
+iteration 600 took 68ns
+total=49995000
+iteration 601 took 76ns
+total=49995000
+iteration 602 took 162ns
+total=49995000
+iteration 603 took 89ns
+total=49995000
+iteration 604 took 75ns
+total=49995000
+iteration 605 took 73ns
+total=49995000
+iteration 606 took 63ns
+total=49995000
+iteration 607 took 78ns
+total=49995000
+iteration 608 took 73ns
+total=49995000
+iteration 609 took 56ns
+total=49995000
+iteration 610 took 71ns
+total=49995000
+iteration 611 took 80ns
+total=49995000
+iteration 612 took 65ns
+total=49995000
+iteration 613 took 80ns
+total=49995000
+iteration 614 took 60ns
+total=49995000
+iteration 615 took 82ns
+total=49995000
+iteration 616 took 75ns
+total=49995000
+iteration 617 took 73ns
+total=49995000
+iteration 618 took 69ns
+total=49995000
+iteration 619 took 60ns
+total=49995000
+iteration 620 took 66ns
+total=49995000
+iteration 621 took 68ns
+total=49995000
+iteration 622 took 64ns
+total=49995000
+iteration 623 took 75ns
+total=49995000
+iteration 624 took 77ns
+total=49995000
+iteration 625 took 77ns
+total=49995000
+iteration 626 took 144ns
+total=49995000
+iteration 627 took 82ns
+total=49995000
+iteration 628 took 77ns
+total=49995000
+iteration 629 took 79ns
+total=49995000
+iteration 630 took 80ns
+total=49995000
+iteration 631 took 80ns
+total=49995000
+iteration 632 took 77ns
+total=49995000
+iteration 633 took 78ns
+total=49995000
+iteration 634 took 86ns
+total=49995000
+iteration 635 took 77ns
+total=49995000
+iteration 636 took 81ns
+total=49995000
+iteration 637 took 78ns
+total=49995000
+iteration 638 took 78ns
+total=49995000
+iteration 639 took 76ns
+total=49995000
+iteration 640 took 75ns
+total=49995000
+iteration 641 took 80ns
+total=49995000
+iteration 642 took 80ns
+total=49995000
+iteration 643 took 90ns
+total=49995000
+iteration 644 took 83ns
+total=49995000
+iteration 645 took 78ns
+total=49995000
+iteration 646 took 77ns
+total=49995000
+iteration 647 took 70ns
+total=49995000
+iteration 648 took 62ns
+total=49995000
+iteration 649 took 72ns
+total=49995000
+iteration 650 took 80ns
+total=49995000
+iteration 651 took 142ns
+total=49995000
+iteration 652 took 64ns
+total=49995000
+iteration 653 took 76ns
+total=49995000
+iteration 654 took 75ns
+total=49995000
+iteration 655 took 72ns
+total=49995000
+iteration 656 took 72ns
+total=49995000
+iteration 657 took 67ns
+total=49995000
+iteration 658 took 84ns
+total=49995000
+iteration 659 took 77ns
+total=49995000
+iteration 660 took 57ns
+total=49995000
+iteration 661 took 82ns
+total=49995000
+iteration 662 took 62ns
+total=49995000
+iteration 663 took 68ns
+total=49995000
+iteration 664 took 75ns
+total=49995000
+iteration 665 took 70ns
+total=49995000
+iteration 666 took 60ns
+total=49995000
+iteration 667 took 75ns
+total=49995000
+iteration 668 took 68ns
+total=49995000
+iteration 669 took 68ns
+total=49995000
+iteration 670 took 80ns
+total=49995000
+iteration 671 took 63ns
+total=49995000
+iteration 672 took 65ns
+total=49995000
+iteration 673 took 73ns
+total=49995000
+iteration 674 took 68ns
+total=49995000
+iteration 675 took 81ns
+total=49995000
+iteration 676 took 146ns
+total=49995000
+iteration 677 took 80ns
+total=49995000
+iteration 678 took 85ns
+total=49995000
+iteration 679 took 70ns
+total=49995000
+iteration 680 took 86ns
+total=49995000
+iteration 681 took 75ns
+total=49995000
+iteration 682 took 70ns
+total=49995000
+iteration 683 took 75ns
+total=49995000
+iteration 684 took 62ns
+total=49995000
+iteration 685 took 74ns
+total=49995000
+iteration 686 took 75ns
+total=49995000
+iteration 687 took 75ns
+total=49995000
+iteration 688 took 69ns
+total=49995000
+iteration 689 took 72ns
+total=49995000
+iteration 690 took 58ns
+total=49995000
+iteration 691 took 72ns
+total=49995000
+iteration 692 took 70ns
+total=49995000
+iteration 693 took 75ns
+total=49995000
+iteration 694 took 76ns
+total=49995000
+iteration 695 took 65ns
+total=49995000
+iteration 696 took 73ns
+total=49995000
+iteration 697 took 69ns
+total=49995000
+iteration 698 took 79ns
+total=49995000
+iteration 699 took 75ns
+total=49995000
+iteration 700 took 67ns
+total=49995000
+iteration 701 took 164ns
+total=49995000
+iteration 702 took 72ns
+total=49995000
+iteration 703 took 72ns
+total=49995000
+iteration 704 took 75ns
+total=49995000
+iteration 705 took 70ns
+total=49995000
+iteration 706 took 75ns
+total=49995000
+iteration 707 took 77ns
+total=49995000
+iteration 708 took 65ns
+total=49995000
+iteration 709 took 57ns
+total=49995000
+iteration 710 took 75ns
+total=49995000
 iteration 711 took 60ns
-iteration 712 took 59ns
-iteration 713 took 42ns
-iteration 714 took 60ns
-iteration 715 took 57ns
-iteration 716 took 42ns
-iteration 717 took 56ns
-iteration 718 took 59ns
-iteration 719 took 58ns
-iteration 720 took 59ns
-iteration 721 took 59ns
-iteration 722 took 58ns
-iteration 723 took 52ns
-iteration 724 took 59ns
-iteration 725 took 59ns
-iteration 726 took 59ns
-iteration 727 took 59ns
-iteration 728 took 60ns
-iteration 729 took 58ns
-iteration 730 took 56ns
-iteration 731 took 59ns
-iteration 732 took 62ns
-iteration 733 took 62ns
-iteration 734 took 51ns
-iteration 735 took 55ns
-iteration 736 took 53ns
-iteration 737 took 59ns
+total=49995000
+iteration 712 took 69ns
+total=49995000
+iteration 713 took 55ns
+total=49995000
+iteration 714 took 79ns
+total=49995000
+iteration 715 took 72ns
+total=49995000
+iteration 716 took 71ns
+total=49995000
+iteration 717 took 69ns
+total=49995000
+iteration 718 took 62ns
+total=49995000
+iteration 719 took 72ns
+total=49995000
+iteration 720 took 64ns
+total=49995000
+iteration 721 took 73ns
+total=49995000
+iteration 722 took 75ns
+total=49995000
+iteration 723 took 80ns
+total=49995000
+iteration 724 took 69ns
+total=49995000
+iteration 725 took 77ns
+total=49995000
+iteration 726 took 152ns
+total=49995000
+iteration 727 took 63ns
+total=49995000
+iteration 728 took 83ns
+total=49995000
+iteration 729 took 83ns
+total=49995000
+iteration 730 took 69ns
+total=49995000
+iteration 731 took 65ns
+total=49995000
+iteration 732 took 68ns
+total=49995000
+iteration 733 took 80ns
+total=49995000
+iteration 734 took 77ns
+total=49995000
+iteration 735 took 68ns
+total=49995000
+iteration 736 took 77ns
+total=49995000
+iteration 737 took 77ns
+total=49995000
 iteration 738 took 58ns
-iteration 739 took 54ns
-iteration 740 took 50ns
-iteration 741 took 69ns
-iteration 742 took 46ns
-iteration 743 took 39ns
-iteration 744 took 39ns
-iteration 745 took 43ns
-iteration 746 took 46ns
-iteration 747 took 48ns
-iteration 748 took 44ns
-iteration 749 took 56ns
-iteration 750 took 43ns
-iteration 751 took 41ns
-iteration 752 took 45ns
-iteration 753 took 41ns
-iteration 754 took 41ns
-iteration 755 took 41ns
-iteration 756 took 41ns
-iteration 757 took 45ns
-iteration 758 took 49ns
-iteration 759 took 44ns
-iteration 760 took 44ns
-iteration 761 took 40ns
-iteration 762 took 55ns
-iteration 763 took 52ns
-iteration 764 took 40ns
-iteration 765 took 55ns
-iteration 766 took 52ns
-iteration 767 took 50ns
-iteration 768 took 40ns
-iteration 769 took 40ns
-iteration 770 took 43ns
-iteration 771 took 40ns
-iteration 772 took 40ns
-iteration 773 took 42ns
-iteration 774 took 47ns
-iteration 775 took 40ns
-iteration 776 took 41ns
-iteration 777 took 55ns
-iteration 778 took 41ns
-iteration 779 took 51ns
-iteration 780 took 40ns
-iteration 781 took 46ns
-iteration 782 took 88ns
-iteration 783 took 41ns
-iteration 784 took 44ns
-iteration 785 took 47ns
-iteration 786 took 43ns
-iteration 787 took 52ns
-iteration 788 took 53ns
-iteration 789 took 49ns
-iteration 790 took 44ns
-iteration 791 took 53ns
-iteration 792 took 48ns
-iteration 793 took 39ns
-iteration 794 took 44ns
-iteration 795 took 40ns
-iteration 796 took 42ns
-iteration 797 took 41ns
-iteration 798 took 42ns
-iteration 799 took 52ns
-iteration 800 took 49ns
-iteration 801 took 51ns
-iteration 802 took 51ns
-iteration 803 took 50ns
-iteration 804 took 47ns
-iteration 805 took 54ns
-iteration 806 took 45ns
-iteration 807 took 48ns
-iteration 808 took 49ns
-iteration 809 took 50ns
-iteration 810 took 49ns
-iteration 811 took 40ns
-iteration 812 took 51ns
-iteration 813 took 52ns
-iteration 814 took 52ns
-iteration 815 took 40ns
-iteration 816 took 56ns
-iteration 817 took 48ns
-iteration 818 took 52ns
-iteration 819 took 41ns
-iteration 820 took 41ns
-iteration 821 took 41ns
-iteration 822 took 42ns
-iteration 823 took 110ns
-iteration 824 took 68ns
-iteration 825 took 50ns
-iteration 826 took 49ns
-iteration 827 took 52ns
-iteration 828 took 50ns
-iteration 829 took 54ns
-iteration 830 took 50ns
-iteration 831 took 51ns
-iteration 832 took 50ns
-iteration 833 took 49ns
-iteration 834 took 48ns
-iteration 835 took 51ns
-iteration 836 took 54ns
-iteration 837 took 52ns
-iteration 838 took 55ns
-iteration 839 took 51ns
-iteration 840 took 52ns
-iteration 841 took 49ns
-iteration 842 took 49ns
-iteration 843 took 56ns
-iteration 844 took 55ns
-iteration 845 took 55ns
-iteration 846 took 53ns
-iteration 847 took 56ns
-iteration 848 took 48ns
-iteration 849 took 55ns
-iteration 850 took 43ns
-iteration 851 took 48ns
-iteration 852 took 52ns
-iteration 853 took 54ns
-iteration 854 took 51ns
-iteration 855 took 50ns
-iteration 856 took 51ns
-iteration 857 took 53ns
-iteration 858 took 49ns
-iteration 859 took 55ns
-iteration 860 took 51ns
-iteration 861 took 55ns
-iteration 862 took 51ns
-iteration 863 took 47ns
-iteration 864 took 96ns
-iteration 865 took 60ns
-iteration 866 took 56ns
-iteration 867 took 56ns
-iteration 868 took 41ns
-iteration 869 took 49ns
-iteration 870 took 40ns
-iteration 871 took 45ns
-iteration 872 took 42ns
-iteration 873 took 40ns
-iteration 874 took 41ns
-iteration 875 took 54ns
-iteration 876 took 53ns
-iteration 877 took 51ns
-iteration 878 took 40ns
-iteration 879 took 56ns
-iteration 880 took 51ns
-iteration 881 took 50ns
-iteration 882 took 42ns
-iteration 883 took 41ns
-iteration 884 took 55ns
-iteration 885 took 49ns
-iteration 886 took 56ns
-iteration 887 took 41ns
-iteration 888 took 52ns
-iteration 889 took 51ns
-iteration 890 took 54ns
-iteration 891 took 59ns
-iteration 892 took 54ns
-iteration 893 took 52ns
-iteration 894 took 53ns
-iteration 895 took 59ns
-iteration 896 took 53ns
-iteration 897 took 45ns
-iteration 898 took 39ns
-iteration 899 took 49ns
-iteration 900 took 54ns
-iteration 901 took 54ns
-iteration 902 took 49ns
-iteration 903 took 44ns
-iteration 904 took 49ns
-iteration 905 took 55ns
-iteration 906 took 52ns
-iteration 907 took 40ns
-iteration 908 took 49ns
-iteration 909 took 47ns
-iteration 910 took 56ns
-iteration 911 took 47ns
-iteration 912 took 42ns
-iteration 913 took 51ns
-iteration 914 took 41ns
-iteration 915 took 54ns
-iteration 916 took 42ns
-iteration 917 took 48ns
-iteration 918 took 42ns
-iteration 919 took 57ns
-iteration 920 took 43ns
-iteration 921 took 45ns
-iteration 922 took 40ns
-iteration 923 took 54ns
-iteration 924 took 60ns
-iteration 925 took 49ns
-iteration 926 took 58ns
-iteration 927 took 50ns
-iteration 928 took 57ns
-iteration 929 took 50ns
-iteration 930 took 52ns
-iteration 931 took 43ns
-iteration 932 took 53ns
-iteration 933 took 50ns
-iteration 934 took 40ns
-iteration 935 took 41ns
-iteration 936 took 40ns
-iteration 937 took 40ns
-iteration 938 took 48ns
-iteration 939 took 52ns
-iteration 940 took 52ns
-iteration 941 took 46ns
-iteration 942 took 56ns
-iteration 943 took 57ns
-iteration 944 took 43ns
-iteration 945 took 57ns
-iteration 946 took 105ns
-iteration 947 took 72ns
-iteration 948 took 61ns
-iteration 949 took 54ns
-iteration 950 took 53ns
-iteration 951 took 51ns
-iteration 952 took 54ns
-iteration 953 took 53ns
-iteration 954 took 52ns
-iteration 955 took 48ns
-iteration 956 took 56ns
-iteration 957 took 47ns
-iteration 958 took 48ns
-iteration 959 took 50ns
-iteration 960 took 52ns
-iteration 961 took 50ns
-iteration 962 took 55ns
-iteration 963 took 45ns
-iteration 964 took 56ns
-iteration 965 took 44ns
-iteration 966 took 56ns
+total=49995000
+iteration 739 took 66ns
+total=49995000
+iteration 740 took 70ns
+total=49995000
+iteration 741 took 75ns
+total=49995000
+iteration 742 took 77ns
+total=49995000
+iteration 743 took 80ns
+total=49995000
+iteration 744 took 60ns
+total=49995000
+iteration 745 took 76ns
+total=49995000
+iteration 746 took 63ns
+total=49995000
+iteration 747 took 78ns
+total=49995000
+iteration 748 took 77ns
+total=49995000
+iteration 749 took 55ns
+total=49995000
+iteration 750 took 73ns
+total=49995000
+iteration 751 took 159ns
+total=49995000
+iteration 752 took 78ns
+total=49995000
+iteration 753 took 72ns
+total=49995000
+iteration 754 took 68ns
+total=49995000
+iteration 755 took 60ns
+total=49995000
+iteration 756 took 73ns
+total=49995000
+iteration 757 took 75ns
+total=49995000
+iteration 758 took 77ns
+total=49995000
+iteration 759 took 66ns
+total=49995000
+iteration 760 took 75ns
+total=49995000
+iteration 761 took 75ns
+total=49995000
+iteration 762 took 57ns
+total=49995000
+iteration 763 took 66ns
+total=49995000
+iteration 764 took 68ns
+total=49995000
+iteration 765 took 69ns
+total=49995000
+iteration 766 took 70ns
+total=49995000
+iteration 767 took 61ns
+total=49995000
+iteration 768 took 73ns
+total=49995000
+iteration 769 took 77ns
+total=49995000
+iteration 770 took 63ns
+total=49995000
+iteration 771 took 70ns
+total=49995000
+iteration 772 took 69ns
+total=49995000
+iteration 773 took 73ns
+total=49995000
+iteration 774 took 68ns
+total=49995000
+iteration 775 took 78ns
+total=49995000
+iteration 776 took 150ns
+total=49995000
+iteration 777 took 70ns
+total=49995000
+iteration 778 took 56ns
+total=49995000
+iteration 779 took 58ns
+total=49995000
+iteration 780 took 58ns
+total=49995000
+iteration 781 took 69ns
+total=49995000
+iteration 782 took 69ns
+total=49995000
+iteration 783 took 70ns
+total=49995000
+iteration 784 took 70ns
+total=49995000
+iteration 785 took 72ns
+total=49995000
+iteration 786 took 70ns
+total=49995000
+iteration 787 took 67ns
+total=49995000
+iteration 788 took 74ns
+total=49995000
+iteration 789 took 76ns
+total=49995000
+iteration 790 took 70ns
+total=49995000
+iteration 791 took 78ns
+total=49995000
+iteration 792 took 90ns
+total=49995000
+iteration 793 took 78ns
+total=49995000
+iteration 794 took 70ns
+total=49995000
+iteration 795 took 58ns
+total=49995000
+iteration 796 took 65ns
+total=49995000
+iteration 797 took 66ns
+total=49995000
+iteration 798 took 78ns
+total=49995000
+iteration 799 took 66ns
+total=49995000
+iteration 800 took 82ns
+total=49995000
+iteration 801 took 127ns
+total=49995000
+iteration 802 took 75ns
+total=49995000
+iteration 803 took 82ns
+total=49995000
+iteration 804 took 60ns
+total=49995000
+iteration 805 took 59ns
+total=49995000
+iteration 806 took 63ns
+total=49995000
+iteration 807 took 70ns
+total=49995000
+iteration 808 took 83ns
+total=49995000
+iteration 809 took 80ns
+total=49995000
+iteration 810 took 77ns
+total=49995000
+iteration 811 took 73ns
+total=49995000
+iteration 812 took 75ns
+total=49995000
+iteration 813 took 79ns
+total=49995000
+iteration 814 took 67ns
+total=49995000
+iteration 815 took 58ns
+total=49995000
+iteration 816 took 75ns
+total=49995000
+iteration 817 took 72ns
+total=49995000
+iteration 818 took 66ns
+total=49995000
+iteration 819 took 71ns
+total=49995000
+iteration 820 took 69ns
+total=49995000
+iteration 821 took 62ns
+total=49995000
+iteration 822 took 69ns
+total=49995000
+iteration 823 took 70ns
+total=49995000
+iteration 824 took 67ns
+total=49995000
+iteration 825 took 77ns
+total=49995000
+iteration 826 took 187ns
+total=49995000
+iteration 827 took 62ns
+total=49995000
+iteration 828 took 88ns
+total=49995000
+iteration 829 took 76ns
+total=49995000
+iteration 830 took 80ns
+total=49995000
+iteration 831 took 77ns
+total=49995000
+iteration 832 took 75ns
+total=49995000
+iteration 833 took 73ns
+total=49995000
+iteration 834 took 63ns
+total=49995000
+iteration 835 took 71ns
+total=49995000
+iteration 836 took 77ns
+total=49995000
+iteration 837 took 66ns
+total=49995000
+iteration 838 took 73ns
+total=49995000
+iteration 839 took 72ns
+total=49995000
+iteration 840 took 77ns
+total=49995000
+iteration 841 took 70ns
+total=49995000
+iteration 842 took 64ns
+total=49995000
+iteration 843 took 73ns
+total=49995000
+iteration 844 took 75ns
+total=49995000
+iteration 845 took 62ns
+total=49995000
+iteration 846 took 72ns
+total=49995000
+iteration 847 took 64ns
+total=49995000
+iteration 848 took 67ns
+total=49995000
+iteration 849 took 75ns
+total=49995000
+iteration 850 took 65ns
+total=49995000
+iteration 851 took 160ns
+total=49995000
+iteration 852 took 77ns
+total=49995000
+iteration 853 took 76ns
+total=49995000
+iteration 854 took 73ns
+total=49995000
+iteration 855 took 70ns
+total=49995000
+iteration 856 took 73ns
+total=49995000
+iteration 857 took 60ns
+total=49995000
+iteration 858 took 72ns
+total=49995000
+iteration 859 took 77ns
+total=49995000
+iteration 860 took 74ns
+total=49995000
+iteration 861 took 75ns
+total=49995000
+iteration 862 took 60ns
+total=49995000
+iteration 863 took 76ns
+total=49995000
+iteration 864 took 63ns
+total=49995000
+iteration 865 took 97ns
+total=49995000
+iteration 866 took 68ns
+total=49995000
+iteration 867 took 57ns
+total=49995000
+iteration 868 took 65ns
+total=49995000
+iteration 869 took 86ns
+total=49995000
+iteration 870 took 72ns
+total=49995000
+iteration 871 took 65ns
+total=49995000
+iteration 872 took 60ns
+total=49995000
+iteration 873 took 67ns
+total=49995000
+iteration 874 took 65ns
+total=49995000
+iteration 875 took 61ns
+total=49995000
+iteration 876 took 158ns
+total=49995000
+iteration 877 took 90ns
+total=49995000
+iteration 878 took 81ns
+total=49995000
+iteration 879 took 80ns
+total=49995000
+iteration 880 took 75ns
+total=49995000
+iteration 881 took 68ns
+total=49995000
+iteration 882 took 56ns
+total=49995000
+iteration 883 took 69ns
+total=49995000
+iteration 884 took 70ns
+total=49995000
+iteration 885 took 68ns
+total=49995000
+iteration 886 took 59ns
+total=49995000
+iteration 887 took 70ns
+total=49995000
+iteration 888 took 68ns
+total=49995000
+iteration 889 took 68ns
+total=49995000
+iteration 890 took 59ns
+total=49995000
+iteration 891 took 57ns
+total=49995000
+iteration 892 took 62ns
+total=49995000
+iteration 893 took 55ns
+total=49995000
+iteration 894 took 63ns
+total=49995000
+iteration 895 took 63ns
+total=49995000
+iteration 896 took 85ns
+total=49995000
+iteration 897 took 58ns
+total=49995000
+iteration 898 took 72ns
+total=49995000
+iteration 899 took 67ns
+total=49995000
+iteration 900 took 60ns
+total=49995000
+iteration 901 took 449ns
+total=49995000
+iteration 902 took 92ns
+total=49995000
+iteration 903 took 75ns
+total=49995000
+iteration 904 took 75ns
+total=49995000
+iteration 905 took 73ns
+total=49995000
+iteration 906 took 68ns
+total=49995000
+iteration 907 took 77ns
+total=49995000
+iteration 908 took 76ns
+total=49995000
+iteration 909 took 76ns
+total=49995000
+iteration 910 took 75ns
+total=49995000
+iteration 911 took 72ns
+total=49995000
+iteration 912 took 70ns
+total=49995000
+iteration 913 took 73ns
+total=49995000
+iteration 914 took 71ns
+total=49995000
+iteration 915 took 78ns
+total=49995000
+iteration 916 took 61ns
+total=49995000
+iteration 917 took 58ns
+total=49995000
+iteration 918 took 64ns
+total=49995000
+iteration 919 took 65ns
+total=49995000
+iteration 920 took 67ns
+total=49995000
+iteration 921 took 59ns
+total=49995000
+iteration 922 took 71ns
+total=49995000
+iteration 923 took 65ns
+total=49995000
+iteration 924 took 74ns
+total=49995000
+iteration 925 took 57ns
+total=49995000
+iteration 926 took 145ns
+total=49995000
+iteration 927 took 89ns
+total=49995000
+iteration 928 took 78ns
+total=49995000
+iteration 929 took 74ns
+total=49995000
+iteration 930 took 78ns
+total=49995000
+iteration 931 took 80ns
+total=49995000
+iteration 932 took 70ns
+total=49995000
+iteration 933 took 77ns
+total=49995000
+iteration 934 took 57ns
+total=49995000
+iteration 935 took 80ns
+total=49995000
+iteration 936 took 82ns
+total=49995000
+iteration 937 took 68ns
+total=49995000
+iteration 938 took 63ns
+total=49995000
+iteration 939 took 63ns
+total=49995000
+iteration 940 took 80ns
+total=49995000
+iteration 941 took 80ns
+total=49995000
+iteration 942 took 76ns
+total=49995000
+iteration 943 took 79ns
+total=49995000
+iteration 944 took 80ns
+total=49995000
+iteration 945 took 75ns
+total=49995000
+iteration 946 took 75ns
+total=49995000
+iteration 947 took 76ns
+total=49995000
+iteration 948 took 80ns
+total=49995000
+iteration 949 took 60ns
+total=49995000
+iteration 950 took 65ns
+total=49995000
+iteration 951 took 123ns
+total=49995000
+iteration 952 took 70ns
+total=49995000
+iteration 953 took 70ns
+total=49995000
+iteration 954 took 77ns
+total=49995000
+iteration 955 took 80ns
+total=49995000
+iteration 956 took 59ns
+total=49995000
+iteration 957 took 65ns
+total=49995000
+iteration 958 took 60ns
+total=49995000
+iteration 959 took 55ns
+total=49995000
+iteration 960 took 55ns
+total=49995000
+iteration 961 took 59ns
+total=49995000
+iteration 962 took 72ns
+total=49995000
+iteration 963 took 55ns
+total=49995000
+iteration 964 took 78ns
+total=49995000
+iteration 965 took 57ns
+total=49995000
+iteration 966 took 80ns
+total=49995000
 iteration 967 took 57ns
-iteration 968 took 54ns
-iteration 969 took 55ns
-iteration 970 took 53ns
-iteration 971 took 56ns
-iteration 972 took 54ns
-iteration 973 took 57ns
-iteration 974 took 51ns
-iteration 975 took 47ns
-iteration 976 took 54ns
-iteration 977 took 53ns
-iteration 978 took 54ns
-iteration 979 took 50ns
-iteration 980 took 52ns
-iteration 981 took 53ns
-iteration 982 took 55ns
-iteration 983 took 49ns
-iteration 984 took 47ns
-iteration 985 took 54ns
-iteration 986 took 49ns
-iteration 987 took 93ns
-iteration 988 took 59ns
-iteration 989 took 49ns
-iteration 990 took 53ns
-iteration 991 took 53ns
-iteration 992 took 56ns
-iteration 993 took 53ns
-iteration 994 took 48ns
-iteration 995 took 41ns
-iteration 996 took 48ns
-iteration 997 took 56ns
-iteration 998 took 56ns
-iteration 999 took 56ns
+total=49995000
+iteration 968 took 74ns
+total=49995000
+iteration 969 took 65ns
+total=49995000
+iteration 970 took 76ns
+total=49995000
+iteration 971 took 73ns
+total=49995000
+iteration 972 took 60ns
+total=49995000
+iteration 973 took 68ns
+total=49995000
+iteration 974 took 55ns
+total=49995000
+iteration 975 took 67ns
+total=49995000
+iteration 976 took 105ns
+total=49995000
+iteration 977 took 80ns
+total=49995000
+iteration 978 took 60ns
+total=49995000
+iteration 979 took 63ns
+total=49995000
+iteration 980 took 77ns
+total=49995000
+iteration 981 took 79ns
+total=49995000
+iteration 982 took 79ns
+total=49995000
+iteration 983 took 71ns
+total=49995000
+iteration 984 took 70ns
+total=49995000
+iteration 985 took 73ns
+total=49995000
+iteration 986 took 76ns
+total=49995000
+iteration 987 took 73ns
+total=49995000
+iteration 988 took 79ns
+total=49995000
+iteration 989 took 75ns
+total=49995000
+iteration 990 took 79ns
+total=49995000
+iteration 991 took 63ns
+total=49995000
+iteration 992 took 77ns
+total=49995000
+iteration 993 took 72ns
+total=49995000
+iteration 994 took 77ns
+total=49995000
+iteration 995 took 78ns
+total=49995000
+iteration 996 took 58ns
+total=49995000
+iteration 997 took 73ns
+total=49995000
+iteration 998 took 76ns
+total=49995000
+iteration 999 took 76ns
 ```
 
 ## Full java output

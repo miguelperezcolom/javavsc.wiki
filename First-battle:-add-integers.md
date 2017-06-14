@@ -98,6 +98,8 @@ I understand that, as expected, as soon as the JIT compiler run the execution ti
   
 I did not expected java to win so soon, but there it is ;)
 
+I know it is not a huge difference, but it's nice to see that my expectations are being fulfilled.
+
 
 ## Full c++ output
 

@@ -9,7 +9,7 @@ For java we had to wait the JIT to run before seeing decent times, but it just t
 
 Those 60 iterations warmup are twopenny if we think that, on production, a server will be running during days and each day it will handle millions of requests.
 
-In fact, differences seemed to be rather due to different compiler optimizations than to other thing.
+My firsts test where of no use as when compilers optimized the code my operations where simply removed. I had to modify my initial tests until I was sure that it was being actually executed.
 
 Here you have a little comparison of my tests:
 

@@ -96,7 +96,7 @@ I understand that, as expected, as soon as the JIT compiler run the execution ti
 
 ## So the winner is none
   
-Time have been slightly better with java but, anyway, I would say it is a technical tie.
+Execution times have been slightly better with java but, anyway, I will say we have a technical tie for the first test.
 
 It's nice to see that my expectations are being fulfilled ;)
 

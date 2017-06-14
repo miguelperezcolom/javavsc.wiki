@@ -1,0 +1,28 @@
+This first test will do some basic operations.
+
+- add and substract integers 10000 times
+- calculate 100 digits from number PI
+
+The first tests showed that, as expected, runtime times were more or less the same for java and c++.
+
+For java we had to wait the JIT to run before seeing decent times, but it just took 60 iterations for it to happen. 
+
+Those 60 iterations warmup are twopenny if we think that, on production, a server will be running during days and each day it will handle millions of requests.
+
+In fact, differences seemed to be rather due to different compiler optimizations than to other thing.
+
+Here you have a little comparison of my tests:
+
+Language | Avg. time for test 1 | Avg. time for test 2
+-------- | -------------------- | --------------------
+Java on Oracle's jdk 1.8 | 40 ns | 75 ms
+C++ compiled with clang compiler | 50 ns | 70 ms
+C++ compiled with VS2015 in release mode and O2 optimizations | 70 ns | 666 ms
+
+## And the winner is
+
+Results are quite clear: for run tests there is no significant difference.
+
+I will wait for further testing, though I think the real difference 
+
+

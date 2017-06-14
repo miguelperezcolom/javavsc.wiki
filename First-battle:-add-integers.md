@@ -80,3 +80,20 @@ public class App
 }
 
 ```
+
+## Runing the c++ version
+
+It took approximately 19.000 ns for each iteration. The execution time was more or less the same for the 1000 iterations.
+
+When run in debug it took 20.000 ns for each iteration. Also the same time for each call to the test() method.
+
+
+## Runing the java version
+
+It took approximately from 70.000 to 1815107 ns for the first 63 call to the test() method, but from execution 64 the time was of only 50 ns.
+
+I understand that, as expected, as soon as the JIT compiler run the execution time downloaded to better times than for C++. 
+
+## So the winner is Java
+  
+

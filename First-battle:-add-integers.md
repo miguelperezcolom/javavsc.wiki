@@ -94,11 +94,11 @@ It took approximately from 70.000 to 1815107 ns for the first 63 call to the tes
 
 I understand that, as expected, as soon as the JIT compiler run the execution time downloaded to better times than for C++. 
 
-## So the winner is Java
+## So the winner is none
   
-I did not expected java to win so soon, but there it is ;)
+Time have been slightly better with java but, anyway, I would say it is a technical tie.
 
-I know it is not a huge difference, but it's nice to see that my expectations are being fulfilled.
+It's nice to see that my expectations are being fulfilled ;)
 
 
 ## Full c++ output

@@ -2114,7 +2114,10 @@ iteration 999 took 46 ns.
 
 ## Running in Windows
 
-When run on windows, the response times are quite different:
+When run on windows, the response times are quite different.
+
+It was run in release mode with Maximize Speed (/O2).
+
 
 ```
 total=49995000

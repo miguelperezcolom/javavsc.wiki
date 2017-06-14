@@ -90,13 +90,13 @@ The execution time was more or less the same for the 1000 iterations.
 
 ## Runing the java version
 
-It took approximately from 70.000 to 1815107 ns for the first 63 call to the test() method, but from execution 64 the time was of only 50 ns.
+It took approximately from 70.000 to 1815107 ns for the first 63 call to the test() method, but from execution 64 the time was of only 40 ns.
 
 I understand that, as expected, as soon as the JIT compiler run the execution time downloaded to better times than for C++. 
 
 ## So the winner is Java
   
-I did not expected java to win so soon, but there it is.
+I did not expected java to win so soon, but there it is ;)
 
 
 ## Full c++ output

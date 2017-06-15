@@ -21,6 +21,8 @@ C++ compiled with VS2015 in release mode and O2 optimizations | 2 ms | 666 ms
 
 Where test1 just adds and substracts integers 10.000 times and test 2 calculates the first 100 digits of number PI.
 
+Test 2 was slightly better for c++, but I understand that it was due to the way the result was built. I'm sure that if I work a little more on it execution times on java will become the best even for test 2. 
+
 
 All tests run on my macbook pro. Windows test was also run on my macbook, runing windows 10 installed on a partition of my macbook.
 

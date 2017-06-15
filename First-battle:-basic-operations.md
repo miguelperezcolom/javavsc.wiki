@@ -21,6 +21,9 @@ C++ compiled with VS2015 in release mode and O2 optimizations | 70 ns | 666 ms
 
 Where test1 just adds and substracts integers 10.000 times and test 2 calculates the first 100 digits of number PI.
 
+
+All tests run on my macbook pro. Windows test was also run on my macbook, runing windows 10 installed on a partition of my macbook.
+
 ## And the winner is
 
 Results are quite clear: for run tests there is **no significant difference**.

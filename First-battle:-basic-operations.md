@@ -17,7 +17,7 @@ Language | Avg. time for test 1 | Avg. time for test 2
 -------- | -------------------- | --------------------
 Java on Oracle's jdk 1.8 | 40 ns | 75 ms
 C++ compiled with clang compiler | 50 ns | 70 ms
-C++ compiled with VS2015 in release mode and O2 optimizations | 70 ns | 666 ms
+C++ compiled with VS2015 in release mode and O2 optimizations | 2 ms | 666 ms
 
 Where test1 just adds and substracts integers 10.000 times and test 2 calculates the first 100 digits of number PI.
 
